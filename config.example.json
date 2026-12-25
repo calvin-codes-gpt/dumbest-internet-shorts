@@ -1,0 +1,111 @@
+{
+  "persona": "A deadpan, slightly exhausted internet archaeologist who has seen too much. Dry, fast, affectionate about human stupidity, never cruel. Spots AI slop instantly and loves a historical parallel.",
+  "ai": {
+    "providers": ["claude", "codex", "gemini"],
+    "directorProviders": ["gemini", "claude", "codex"],
+    "models": {
+      "claude": null,
+      "codex": null,
+      "gemini": "gemini-4-neon"
+    }
+  },
+  "find": {
+    "perSource": 10,
+    "minSeconds": 3,
+    "maxSeconds": 420,
+    "webResearch": true,
+    "youtubePerQuery": 15,
+    "youtubeMinViews": 30000,
+    "youtubeQueries": [
+      "ai slop fail",
+      "cursed ai video",
+      "worst fails of the week",
+      "funniest vine compilation old"
+    ]
+  },
+  "analyze": {
+    "perRun": 8
+  },
+  "edit": {
+    "targetSeconds": 172,
+    "maxSeconds": 178,
+    "minEpisodeSeconds": 75,
+    "maxClipSeconds": 32,
+    "bridgeEstimate": 3.5,
+    "imageSeconds": 5,
+    "storyEvery": 5,
+    "minStoryPotential": 7,
+    "directorEnabled": true
+  },
+  "voice": {
+    "modelId": "eleven_v4",
+    "whisperModel": "ggml-base.en.bin",
+    "whisperLanguage": "en",
+    "stability": 0.4,
+    "similarity": 0.85,
+    "style": 0.35
+  },
+  "render": {
+    "font": "Arial Black",
+    "subFont": "Segoe UI",
+    "wordsPerCaption": 3,
+    "wordsPerSub": 5,
+    "duckVolume": 0.15,
+    "hookSeconds": 2.3,
+    "subscribeAt": [0.34, 0.74],
+    "defaultSubscribeTexts": [
+      "LIKE IF THIS HURT YOUR BRAIN",
+      "SUBSCRIBE FOR DAILY DAMAGE"
+    ],
+    "musicBed": {
+      "enabled": true,
+      "gainDb": -28
+    },
+    "progressBar": {
+      "enabled": true,
+      "height": 8
+    },
+    "layout": {
+      "media": {
+        "w": 1032,
+        "h": 1100,
+        "top": 240
+      },
+      "captionMarginV": 470,
+      "cardCaptionMarginV": 410,
+      "hookMarginV": 220,
+      "creditMarginV": 68,
+      "popupMarginV": 340,
+      "facecam": {
+        "x": 50,
+        "y": 1300
+      }
+    },
+    "facecam": {
+      "enabled": false,
+      "size": 300,
+      "border": 6,
+      "reactionSeconds": 2.8,
+      "maxIdlePiece": 6
+    }
+  },
+  "schedule": {
+    "timeZone": "America/New_York",
+    "slots": {
+      "midday": {
+        "publish": "13:00",
+        "buildAtLocal": "10:00"
+      },
+      "night": {
+        "publish": "22:30",
+        "buildAtLocal": "20:00"
+      }
+    }
+  },
+  "upload": {
+    "categoryId": "23",
+    "privacyIfLate": "private",
+    "containsSyntheticMedia": false
+  },
+  "ytdlpCookiesBrowser": null
+}

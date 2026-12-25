@@ -1,0 +1,5 @@
+# One link per line: URL | optional context for the script writer
+# Works with TikTok, X, YouTube, Reddit, Instagram, Facebook (via yt-dlp) and direct image links.
+# Copy this file to inbox.txt (npm run setup does that) and paste real links below.
+# Processed links are remembered in data/pool.json, so you can keep appending.
+# https://www.tiktok.com/@someone/video/123 | AI "historical photo" with 3 hands

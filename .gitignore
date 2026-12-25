@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local machine config (copy from the *.example templates)
+config.json
+inbox.txt
+
+# Generated / downloaded media and caches
+data/
+episodes/
+ready-to-post/
+assets/.cache/
+assets/sfx/custom/
+assets/music/*
+!assets/music/.gitkeep
+tools/*.bin
+tools/*.wav
+tools/*.srt
+node_modules/
+
+# Personal facecam footage
+assets/reactions/**
+!assets/reactions/README.md
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" role="img" aria-labelledby="title desc">
+  <title id="title">Vertical Short layout</title>
+  <desc id="desc">1080 by 1920 layout with hook, media, captions, credit, and optional facecam.</desc>
+  <rect width="420" height="760" rx="28" fill="#0d0f16"/>
+  <rect x="70" y="30" width="280" height="700" rx="28" fill="#171b27" stroke="#2b3348" stroke-width="4"/>
+  <rect x="78" y="42" width="264" height="8" rx="4" fill="#2a3144"/>
+  <rect x="78" y="42" width="150" height="8" rx="4" fill="#ffd700"/>
+  <rect x="98" y="70" width="224" height="44" rx="10" fill="#22283a"/>
+  <text x="210" y="98" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="14">HOOK TEXT</text>
+  <rect x="98" y="140" width="224" height="280" rx="12" fill="#243049"/>
+  <text x="210" y="285" text-anchor="middle" fill="#9eb0d0" font-family="Segoe UI, Arial, sans-serif" font-size="16">clip / framed card</text>
+  <text x="210" y="470" text-anchor="middle" fill="#ffd700" font-family="Arial Black, Arial, sans-serif" font-size="20">KARAOKE</text>
+  <text x="210" y="498" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="20">CAPTIONS</text>
+  <circle cx="130" cy="620" r="42" fill="#2d364c" stroke="#00d7ff" stroke-width="4"/>
+  <text x="130" y="626" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="12">face</text>
+  <text x="250" y="680" text-anchor="middle" fill="#c9d0e0" font-family="Segoe UI, Arial, sans-serif" font-size="12">source credit</text>
+</svg>

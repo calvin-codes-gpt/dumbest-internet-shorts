@@ -1,0 +1,4 @@
+Run this as a scheduled Grok task twice a day (for example 08:00 and 18:00), then paste the links into inbox.txt, one per line, optionally followed by " | why it's funny".
+
+PROMPT:
+Search X (and the web for Facebook, TikTok, Reddit, Instagram, YouTube) for 10 posts from the last 48 hours that are funny, absurd, thought-provoking or relevant again. Priorities: sloppy AI-generated images/videos that fooled people (melted hands, fake historical photos, engagement bait, impossible physics), epic fails, baffling inventions, cringe ads, confidently wrong viral posts, and old internet or Vine-era clips that are being reshared or suddenly relevant. Skip anything gory, cruel, tragic, sexual, involving embarrassed minors, or political rage-bait. Only give direct links to a single post that contains a video or image, one per line, formatted as: URL | one line on why it's funny. Never repeat a link you've given me before.

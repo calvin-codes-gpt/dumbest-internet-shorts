@@ -1,0 +1,27 @@
+{
+  "name": "dumbest-internet-shorts",
+  "version": "1.0.0",
+  "description": "Find dumb internet clips, write deadpan commentary, voice it, and render looping YouTube Shorts.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node src/setup.mjs",
+    "doctor": "node src/doctor.mjs",
+    "check": "node src/check.mjs",
+    "find": "node src/find.mjs",
+    "analyze": "node src/analyze.mjs",
+    "episode": "node src/episode.mjs",
+    "rerender": "node src/rerender.mjs",
+    "daily": "node src/daily.mjs",
+    "review": "node src/upload.mjs",
+    "approve": "node src/upload.mjs approve",
+    "reject": "node src/upload.mjs reject",
+    "auth": "node src/auth.mjs",
+    "schedule": "node src/schedule.mjs",
+    "unschedule": "node src/schedule.mjs remove"
+  }
+}
