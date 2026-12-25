@@ -1,44 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" role="img" aria-labelledby="title desc">
   <title id="title">Dumbest Internet Shorts pipeline</title>
-  <desc id="desc">Find, analyze, episode, review, then approve or reject. Commands are npm run find, analyze, episode, review, and approve.</desc>
-  <rect width="1180" height="320" rx="24" fill="#12141c"/>
-  <text x="40" y="50" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">How a Short gets made</text>
-  <text x="40" y="80" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="16">The CLI does the watching, writing, voicing, and rendering. You review the cut.</text>
+  <desc id="desc">Find, analyze, episode, review, then approve or reject. Commands are npm run find, analyze, episode, review, approve, and reject.</desc>
+  <rect width="720" height="1080" rx="24" fill="#12141c"/>
+  <text x="36" y="52" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">How a Short gets made</text>
+  <text x="36" y="84" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="18">The CLI watches, writes, voices, and renders. You review the cut.</text>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <rect x="36" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
-    <text x="131" y="150" text-anchor="middle" fill="#00d7ff" font-size="22" font-weight="700">1. Find</text>
-    <text x="131" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">inbox + search</text>
-    <text x="131" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run find</text>
-    <text x="131" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">stores candidates</text>
+    <rect x="36" y="112" width="648" height="150" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <text x="64" y="162" fill="#00d7ff" font-size="26" font-weight="700">1. Find</text>
+    <text x="64" y="198" fill="#f4f1e8" font-size="20">inbox + search</text>
+    <text x="64" y="230" fill="#d7dbe7" font-size="20">npm run find</text>
 
-    <rect x="266" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
-    <text x="361" y="150" text-anchor="middle" fill="#00d7ff" font-size="22" font-weight="700">2. Analyze</text>
-    <text x="361" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">frames + transcript</text>
-    <text x="361" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run analyze</text>
-    <text x="361" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">AI watches the clip</text>
+    <polygon points="360,286 348,270 372,270" fill="#8b93a7"/>
 
-    <rect x="496" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
-    <text x="591" y="150" text-anchor="middle" fill="#ffd700" font-size="22" font-weight="700">3. Episode</text>
-    <text x="591" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">script, voice, render</text>
-    <text x="591" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run episode</text>
-    <text x="591" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">writes short.mp4</text>
+    <rect x="36" y="300" width="648" height="150" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <text x="64" y="350" fill="#00d7ff" font-size="26" font-weight="700">2. Analyze</text>
+    <text x="64" y="386" fill="#f4f1e8" font-size="20">frames + transcript</text>
+    <text x="64" y="418" fill="#d7dbe7" font-size="20">npm run analyze</text>
 
-    <rect x="726" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
-    <text x="821" y="150" text-anchor="middle" fill="#ffd700" font-size="22" font-weight="700">4. Review</text>
-    <text x="821" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">watch the cut</text>
-    <text x="821" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run review</text>
-    <text x="821" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">lists pending folders</text>
+    <polygon points="360,474 348,458 372,458" fill="#8b93a7"/>
 
-    <rect x="956" y="108" width="188" height="168" rx="16" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
-    <text x="1050" y="150" text-anchor="middle" fill="#7CFFB2" font-size="22" font-weight="700">5. Decide</text>
-    <text x="1050" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">approve or reject</text>
-    <text x="1050" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run approve</text>
-    <text x="1050" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">nothing posts first</text>
-  </g>
-  <g fill="#8b93a7">
-    <polygon points="246,192 226,182 226,202"/>
-    <polygon points="476,192 456,182 456,202"/>
-    <polygon points="706,192 686,182 686,202"/>
-    <polygon points="936,192 916,182 916,202"/>
+    <rect x="36" y="488" width="648" height="150" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
+    <text x="64" y="538" fill="#ffd700" font-size="26" font-weight="700">3. Episode</text>
+    <text x="64" y="574" fill="#f4f1e8" font-size="20">script, voice, render</text>
+    <text x="64" y="606" fill="#d7dbe7" font-size="20">npm run episode  →  short.mp4</text>
+
+    <polygon points="360,662 348,646 372,646" fill="#8b93a7"/>
+
+    <rect x="36" y="676" width="648" height="150" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
+    <text x="64" y="726" fill="#ffd700" font-size="26" font-weight="700">4. Review</text>
+    <text x="64" y="762" fill="#f4f1e8" font-size="20">watch the cut</text>
+    <text x="64" y="794" fill="#d7dbe7" font-size="20">npm run review</text>
+
+    <polygon points="360,850 348,834 372,834" fill="#8b93a7"/>
+
+    <rect x="36" y="864" width="648" height="176" rx="16" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
+    <text x="64" y="914" fill="#7CFFB2" font-size="26" font-weight="700">5. Decide</text>
+    <text x="64" y="950" fill="#f4f1e8" font-size="20">approve or reject</text>
+    <text x="64" y="982" fill="#d7dbe7" font-size="20">npm run approve  /  npm run reject</text>
+    <text x="64" y="1014" fill="#d7dbe7" font-size="18">nothing uploads before this</text>
   </g>
 </svg>

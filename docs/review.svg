@@ -1,29 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860" role="img" aria-labelledby="title desc">
   <title id="title">Review, approve, or reject</title>
-  <desc id="desc">npm run review lists pending episodes. Approve packages short.mp4 and post.txt, or uploads if YouTube OAuth is set. Reject deletes the episode folder and returns clips to the pool. Nothing uploads until approve.</desc>
-  <rect width="1100" height="420" rx="24" fill="#12141c"/>
-  <text x="40" y="50" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Nothing uploads until you approve</text>
-  <text x="40" y="80" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="16">Pass the episode folder if more than one Short is waiting. Default = oldest pending.</text>
+  <desc id="desc">npm run review lists pending episodes. Approve packages short.mp4 and post.txt into ready-to-post, or uploads if YouTube OAuth is set. Reject deletes the episode folder and returns clips to the pool. Nothing uploads until approve.</desc>
+  <rect width="720" height="860" rx="24" fill="#12141c"/>
+  <text x="36" y="52" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Nothing uploads until you approve</text>
+  <text x="36" y="84" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="18">Pass the episode folder. Default = oldest pending.</text>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <rect x="40" y="112" width="320" height="260" rx="18" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
-    <text x="200" y="156" text-anchor="middle" fill="#00d7ff" font-size="24" font-weight="700">Review</text>
-    <text x="200" y="198" text-anchor="middle" fill="#f4f1e8" font-size="18">npm run review</text>
-    <text x="200" y="236" text-anchor="middle" fill="#d7dbe7" font-size="16">lists pending folders</text>
-    <text x="200" y="264" text-anchor="middle" fill="#d7dbe7" font-size="16">watch short.mp4</text>
-    <text x="200" y="304" text-anchor="middle" fill="#9aa6bd" font-size="15">oldest pending is first</text>
+    <rect x="36" y="112" width="648" height="210" rx="18" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <text x="64" y="162" fill="#00d7ff" font-size="26" font-weight="700">Review</text>
+    <text x="64" y="200" fill="#f4f1e8" font-size="20">npm run review</text>
+    <text x="64" y="234" fill="#d7dbe7" font-size="18">lists pending folders, oldest first</text>
+    <text x="64" y="266" fill="#d7dbe7" font-size="18">watch short.mp4</text>
 
-    <rect x="390" y="112" width="320" height="260" rx="18" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
-    <text x="550" y="156" text-anchor="middle" fill="#7CFFB2" font-size="24" font-weight="700">Approve</text>
-    <text x="550" y="198" text-anchor="middle" fill="#f4f1e8" font-size="18">npm run approve</text>
-    <text x="550" y="236" text-anchor="middle" fill="#d7dbe7" font-size="16">copies short.mp4</text>
-    <text x="550" y="264" text-anchor="middle" fill="#d7dbe7" font-size="16">and post.txt</text>
-    <text x="550" y="304" text-anchor="middle" fill="#9aa6bd" font-size="15">or uploads if OAuth is set</text>
+    <rect x="36" y="346" width="648" height="230" rx="18" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
+    <text x="64" y="396" fill="#7CFFB2" font-size="26" font-weight="700">Approve</text>
+    <text x="64" y="434" fill="#f4f1e8" font-size="20">npm run approve -- episodes/FOLDER</text>
+    <text x="64" y="468" fill="#d7dbe7" font-size="18">copies short.mp4 and post.txt</text>
+    <text x="64" y="500" fill="#d7dbe7" font-size="18">into ready-to-post/</text>
+    <text x="64" y="532" fill="#d7dbe7" font-size="18">or uploads if YouTube OAuth is set</text>
 
-    <rect x="740" y="112" width="320" height="260" rx="18" fill="#1d2230" stroke="#ff8a8a" stroke-width="2"/>
-    <text x="900" y="156" text-anchor="middle" fill="#ff8a8a" font-size="24" font-weight="700">Reject</text>
-    <text x="900" y="198" text-anchor="middle" fill="#f4f1e8" font-size="18">npm run reject</text>
-    <text x="900" y="236" text-anchor="middle" fill="#d7dbe7" font-size="16">deletes the episode folder</text>
-    <text x="900" y="264" text-anchor="middle" fill="#d7dbe7" font-size="16">returns clips to the pool</text>
-    <text x="900" y="304" text-anchor="middle" fill="#9aa6bd" font-size="15">pass the folder name</text>
+    <rect x="36" y="600" width="648" height="220" rx="18" fill="#1d2230" stroke="#ff8a8a" stroke-width="2"/>
+    <text x="64" y="650" fill="#ff8a8a" font-size="26" font-weight="700">Reject</text>
+    <text x="64" y="688" fill="#f4f1e8" font-size="20">npm run reject -- episodes/FOLDER</text>
+    <text x="64" y="722" fill="#d7dbe7" font-size="18">deletes the episode folder</text>
+    <text x="64" y="754" fill="#d7dbe7" font-size="18">returns clips to the pool</text>
   </g>
 </svg>

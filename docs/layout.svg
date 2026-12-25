@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 980" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1040" role="img" aria-labelledby="title desc">
   <title id="title">Rendered Short layout</title>
-  <desc id="desc">True 9:16 layout: top progress bar, top-centre credit, hook for about 2 seconds, framed or full-bleed clip, gold karaoke captions, optional facecam off by default.</desc>
-  <rect width="720" height="980" rx="28" fill="#0d0f16"/>
+  <desc id="desc">True 9:16 layout: top progress bar, top-centre credit, hook for about 2 seconds, framed or full-bleed clip, gold karaoke captions, optional facecam off by default, and like/subscribe pop-ups.</desc>
+  <rect width="720" height="1040" rx="28" fill="#0d0f16"/>
   <text x="360" y="46" text-anchor="middle" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">What the renderer burns in</text>
   <text x="360" y="74" text-anchor="middle" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="16">1080 x 1920 canvas. You do not place these by hand.</text>
 
@@ -17,22 +17,28 @@
   <text x="360" y="171" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="13">HOOK TEXT  ~2.3s</text>
 
   <rect x="198" y="196" width="324" height="300" rx="10" fill="#243049"/>
-  <text x="360" y="340" text-anchor="middle" fill="#c5d4ee" font-family="Segoe UI, Arial, sans-serif" font-size="16">clip area</text>
-  <text x="360" y="364" text-anchor="middle" fill="#9eb0d0" font-family="Segoe UI, Arial, sans-serif" font-size="13">full-bleed or framed card</text>
+  <text x="360" y="330" text-anchor="middle" fill="#c5d4ee" font-family="Segoe UI, Arial, sans-serif" font-size="16">clip area</text>
+  <text x="360" y="354" text-anchor="middle" fill="#9eb0d0" font-family="Segoe UI, Arial, sans-serif" font-size="13">full-bleed or framed card</text>
 
-  <text x="390" y="560" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="22">HOST <tspan fill="#ffd700">VOICE</tspan></text>
-  <text x="390" y="584" text-anchor="middle" fill="#9aa6bd" font-family="Segoe UI, Arial, sans-serif" font-size="12">karaoke captions</text>
+  <rect x="214" y="430" width="292" height="28" rx="8" fill="#1e1ee0"/>
+  <text x="360" y="449" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="11">SUBSCRIBE POP-UP</text>
 
-  <circle cx="248" cy="640" r="46" fill="#12141c" stroke="#00d7ff" stroke-width="3" stroke-dasharray="7 6"/>
-  <text x="248" y="636" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">optional</text>
-  <text x="248" y="650" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">facecam</text>
+  <!-- captions centred; facecam at scaled default x=50 y=1300 size=300 -->
+  <text x="360" y="560" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="22">HOST <tspan fill="#ffd700">VOICE</tspan></text>
+  <text x="360" y="584" text-anchor="middle" fill="#9aa6bd" font-family="Segoe UI, Arial, sans-serif" font-size="12">karaoke captions</text>
+
+  <circle cx="247" cy="579" r="50" fill="#12141c" fill-opacity="0.55" stroke="#00d7ff" stroke-width="3" stroke-dasharray="7 6"/>
+  <text x="247" y="575" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">optional</text>
+  <text x="247" y="589" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">facecam</text>
 
   <g font-family="Segoe UI, Arial, sans-serif" fill="#d7dbe7" font-size="16">
     <text x="48" y="780">1. Progress bar sits on the top edge.</text>
     <text x="48" y="812">2. Credit pill is top centre, and it stays on.</text>
     <text x="48" y="844">3. Hook text lasts about 2.3 seconds.</text>
     <text x="48" y="876">4. Vertical clips fill the frame. Landscape clips use a framed card.</text>
-    <text x="48" y="908">5. Captions are the host voiceover, not song lyrics. Active word is gold.</text>
-    <text x="48" y="940">6. Facecam is optional and off by default.</text>
+    <text x="48" y="908">5. Captions are the host voiceover. Active word is gold.</text>
+    <text x="48" y="940">6. Facecam is optional and off by default. Wide captions can overlap it.</text>
+    <text x="48" y="972">7. Two like/subscribe pop-ups come from render.defaultSubscribeTexts.</text>
+    <text x="48" y="1004">8. Sometimes: clip-speech subtitles and freeze-frame callouts.</text>
   </g>
 </svg>

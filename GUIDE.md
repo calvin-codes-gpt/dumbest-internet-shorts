@@ -27,7 +27,6 @@ Then clone and set up:
 git clone https://github.com/calvin-codes-gpt/dumbest-internet-shorts.git
 cd dumbest-internet-shorts
 npm run setup
-npm run doctor
 ```
 
 ![Setup steps: clone, npm run setup, fill .env and sign in to an AI CLI, then npm run doctor](docs/setup.svg)
@@ -37,8 +36,6 @@ npm run doctor
 - copy the example `.env`, `config.json`, and `inbox.txt`
 - create `data/`, `episodes/`, `ready-to-post/`, and reaction folders
 - download `tools/ggml-base.en.bin` (about 148 MB) and check its SHA-256
-
-`npm run doctor` prints `OK` or `MISS` for Node, ffmpeg, yt-dlp, Whisper, config, `.env`, and your AI CLI. It never prints secret values. On a fresh clone, empty ElevenLabs keys show as `MISS` until you fill `.env`.
 
 ## 2. Put your secrets in `.env`
 
@@ -57,6 +54,8 @@ Optional:
 - YouTube OAuth fields, only if you want `npm run auth` and automatic upload on approve
 
 `.env` is gitignored. Keep it that way.
+
+Then run `npm run doctor`. It prints `OK` or `MISS` for Node, ffmpeg, yt-dlp, Whisper, config, `.env`, and your AI CLI. It never prints secret values. If the ElevenLabs keys still show `MISS` after you filled `.env`, recheck that file.
 
 ## 3. Tune the show in `config.json`
 
@@ -111,7 +110,9 @@ Run `npm run review` and open the folder it lists. You should see:
 - `edit-plan.json` — the cut list
 - `meta.json` — title, description, tags, schedule time
 
-![Rendered Short layout: top progress bar, top-centre credit, short-lived hook, clip area, gold karaoke captions, optional facecam](docs/layout.svg)
+![Rendered Short layout: top progress bar, top-centre credit, short-lived hook, clip area, gold karaoke captions, optional facecam, like/subscribe pop-ups](docs/layout.svg)
+
+The renderer burns in the progress bar, credit, hook, captions, and two like/subscribe pop-ups from `render.defaultSubscribeTexts`. Facecam stays off unless you enable it.
 
 Want another pass without paying for voice again?
 
