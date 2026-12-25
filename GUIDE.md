@@ -2,7 +2,7 @@
 
 Welcome, internet archaeologist. This is the slow, friendly tour. The short version is in [README.md](README.md).
 
-![Banner](docs/hero.jpg)
+![Cartoon archaeologist unearthing glowing phone clips under the title Dumbest Internet Shorts](docs/hero.jpg)
 
 ## 1. Install the boring tools
 
@@ -30,7 +30,7 @@ npm run setup
 npm run doctor
 ```
 
-![Setup desk](docs/setup.jpg)
+![Setup steps: clone, npm run setup, fill .env and sign in to an AI CLI, then npm run doctor](docs/setup.svg)
 
 `npm run setup` will:
 
@@ -38,7 +38,7 @@ npm run doctor
 - create `data/`, `episodes/`, `ready-to-post/`, and reaction folders
 - download `tools/ggml-base.en.bin` (about 148 MB) and check its SHA-256
 
-`npm run doctor` tells you what is still missing. It never prints secret values.
+`npm run doctor` prints `OK` or `MISS` for Node, ffmpeg, yt-dlp, Whisper, config, `.env`, and your AI CLI. It never prints secret values. On a fresh clone, empty ElevenLabs keys show as `MISS` until you fill `.env`.
 
 ## 2. Put your secrets in `.env`
 
@@ -54,7 +54,7 @@ The ElevenLabs key comes with your plan and spends monthly credits. The voice ID
 Optional:
 
 - `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token`, if you want unattended scheduled runs
-- YouTube OAuth fields, only if you want `npm run auth` and automatic upload
+- YouTube OAuth fields, only if you want `npm run auth` and automatic upload on approve
 
 `.env` is gitignored. Keep it that way.
 
@@ -84,7 +84,7 @@ If you use Grok for live X search, the prompt is in `grok-prompt.txt`. Paste the
 
 ## 5. Make a Short
 
-![Pipeline](docs/pipeline.jpg)
+![Pipeline: find, analyze, episode, review, then approve or reject](docs/pipeline.svg)
 
 ```bash
 npm run find
@@ -104,37 +104,38 @@ If the AI director is rate-limited, a deterministic edit plan still renders.
 
 ## 6. Watch the cut
 
-Open the newest folder in `episodes/`. You should see:
+Run `npm run review` and open the folder it lists. You should see:
 
-- `short.mp4` — the video
+- `short.mp4` — the video approve will use
 - `captions.ass` — burned-in captions
 - `edit-plan.json` — the cut list
 - `meta.json` — title, description, tags, schedule time
 
-![Layout](docs/layout.jpg)
+![Rendered Short layout: top progress bar, top-centre credit, short-lived hook, clip area, gold karaoke captions, optional facecam](docs/layout.svg)
 
 Want another pass without paying for voice again?
 
 ```bash
-npm run rerender -- episodes/YOUR-EPISODE-FOLDER
+npm run rerender -- episodes/YOUR-EPISODE-FOLDER --replace
 ```
 
-That writes `short-v2.mp4` beside the original. Add `--direct` to refresh the AI edit plan, or `--replace` to overwrite `short.mp4`.
+`--replace` overwrites `short.mp4`. Without it, rerender writes `short-v2.mp4`, and approve still packages the original `short.mp4`. Add `--direct` to refresh the AI edit plan.
 
 ## 7. Approve or reject
 
-![Review workflow](docs/review.jpg)
+![Review lists pending folders. Approve copies short.mp4 and post.txt, or uploads if YouTube OAuth is set. Reject deletes the episode folder and returns clips to the pool.](docs/review.svg)
 
 ```bash
 npm run review
-npm run approve
-npm run reject
+npm run approve -- episodes/YOUR-EPISODE-FOLDER
+npm run reject -- episodes/YOUR-EPISODE-FOLDER
 ```
 
-- **Approve** copies `short.mp4` and `post.txt` into `ready-to-post/` and opens YouTube Studio.
+- If you omit the folder, approve and reject use the **oldest** pending episode.
+- **Approve** copies `short.mp4` and `post.txt` into `ready-to-post/`. With YouTube OAuth set up, approve uploads directly instead.
 - **Reject** deletes the episode folder and returns its clips to the pool.
 
-Nothing is posted until you approve it, unless you configured YouTube API upload yourself.
+Nothing uploads until you run `npm run approve`. On Windows, the copy-and-paste path also opens YouTube Studio.
 
 ## 8. Optional extras
 
@@ -173,7 +174,7 @@ Update `yt-dlp`. For login-walled Instagram or Facebook posts, set `"ytdlpCookie
 That is usually a landscape clip inside a fake vertical frame. The renderer tries to detect black bars and blurred sidebars. Re-render after analyze if the source file changed.
 
 **You rejected a Short and want the clips back**  
-Reject already returns them to the pool as `ready`.
+Reject already returns them to the pool as `ready`. The episode folder itself is deleted.
 
 ## What stays off GitHub
 

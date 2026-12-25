@@ -1,34 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 320" role="img" aria-labelledby="title desc">
   <title id="title">Dumbest Internet Shorts pipeline</title>
-  <desc id="desc">Find, analyze, episode, review, then post.</desc>
-  <rect width="1100" height="280" rx="24" fill="#12141c"/>
-  <text x="40" y="48" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Pipeline</text>
+  <desc id="desc">Find, analyze, episode, review, then approve or reject. Commands are npm run find, analyze, episode, review, and approve.</desc>
+  <rect width="1180" height="320" rx="24" fill="#12141c"/>
+  <text x="40" y="50" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">How a Short gets made</text>
+  <text x="40" y="80" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="16">The CLI does the watching, writing, voicing, and rendering. You review the cut.</text>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <rect x="40" y="80" width="170" height="140" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
-    <text x="125" y="130" text-anchor="middle" fill="#00d7ff" font-size="18" font-weight="700">1. Find</text>
-    <text x="125" y="162" text-anchor="middle" fill="#d7dbe7" font-size="14">inbox + search</text>
-    <text x="125" y="184" text-anchor="middle" fill="#d7dbe7" font-size="14">npm run find</text>
-    <rect x="250" y="80" width="170" height="140" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
-    <text x="335" y="130" text-anchor="middle" fill="#00d7ff" font-size="18" font-weight="700">2. Analyze</text>
-    <text x="335" y="162" text-anchor="middle" fill="#d7dbe7" font-size="14">frames + transcript</text>
-    <text x="335" y="184" text-anchor="middle" fill="#d7dbe7" font-size="14">npm run analyze</text>
-    <rect x="460" y="80" width="170" height="140" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
-    <text x="545" y="130" text-anchor="middle" fill="#ffd700" font-size="18" font-weight="700">3. Episode</text>
-    <text x="545" y="162" text-anchor="middle" fill="#d7dbe7" font-size="14">script, voice, edit</text>
-    <text x="545" y="184" text-anchor="middle" fill="#d7dbe7" font-size="14">npm run episode</text>
-    <rect x="670" y="80" width="170" height="140" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
-    <text x="755" y="130" text-anchor="middle" fill="#ffd700" font-size="18" font-weight="700">4. Review</text>
-    <text x="755" y="162" text-anchor="middle" fill="#d7dbe7" font-size="14">watch the cut</text>
-    <text x="755" y="184" text-anchor="middle" fill="#d7dbe7" font-size="14">npm run review</text>
-    <rect x="880" y="80" width="180" height="140" rx="16" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
-    <text x="970" y="130" text-anchor="middle" fill="#7CFFB2" font-size="18" font-weight="700">5. Approve</text>
-    <text x="970" y="162" text-anchor="middle" fill="#d7dbe7" font-size="14">ready-to-post/</text>
-    <text x="970" y="184" text-anchor="middle" fill="#d7dbe7" font-size="14">npm run approve</text>
+    <rect x="36" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <text x="131" y="150" text-anchor="middle" fill="#00d7ff" font-size="22" font-weight="700">1. Find</text>
+    <text x="131" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">inbox + search</text>
+    <text x="131" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run find</text>
+    <text x="131" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">stores candidates</text>
+
+    <rect x="266" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <text x="361" y="150" text-anchor="middle" fill="#00d7ff" font-size="22" font-weight="700">2. Analyze</text>
+    <text x="361" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">frames + transcript</text>
+    <text x="361" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run analyze</text>
+    <text x="361" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">AI watches the clip</text>
+
+    <rect x="496" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
+    <text x="591" y="150" text-anchor="middle" fill="#ffd700" font-size="22" font-weight="700">3. Episode</text>
+    <text x="591" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">script, voice, render</text>
+    <text x="591" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run episode</text>
+    <text x="591" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">writes short.mp4</text>
+
+    <rect x="726" y="108" width="190" height="168" rx="16" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
+    <text x="821" y="150" text-anchor="middle" fill="#ffd700" font-size="22" font-weight="700">4. Review</text>
+    <text x="821" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">watch the cut</text>
+    <text x="821" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run review</text>
+    <text x="821" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">lists pending folders</text>
+
+    <rect x="956" y="108" width="188" height="168" rx="16" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
+    <text x="1050" y="150" text-anchor="middle" fill="#7CFFB2" font-size="22" font-weight="700">5. Decide</text>
+    <text x="1050" y="184" text-anchor="middle" fill="#f4f1e8" font-size="16">approve or reject</text>
+    <text x="1050" y="214" text-anchor="middle" fill="#d7dbe7" font-size="16">npm run approve</text>
+    <text x="1050" y="244" text-anchor="middle" fill="#9aa6bd" font-size="14">nothing posts first</text>
   </g>
   <g fill="#8b93a7">
-    <polygon points="220,150 240,140 240,160"/>
-    <polygon points="430,150 450,140 450,160"/>
-    <polygon points="640,150 660,140 660,160"/>
-    <polygon points="850,150 870,140 870,160"/>
+    <polygon points="246,192 226,182 226,202"/>
+    <polygon points="476,192 456,182 456,202"/>
+    <polygon points="706,192 686,182 686,202"/>
+    <polygon points="936,192 916,182 916,202"/>
   </g>
 </svg>

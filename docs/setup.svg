@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Four-step setup</title>
+  <desc id="desc">Clone the repo, run npm run setup, fill .env and sign in to an AI CLI, then run npm run doctor.</desc>
+  <rect width="1100" height="420" rx="24" fill="#12141c"/>
+  <text x="40" y="52" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Clone, setup, doctor, go</text>
+  <text x="40" y="84" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="16">Real commands. No invented terminal output.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="40" y="116" width="240" height="250" rx="18" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <circle cx="76" cy="156" r="18" fill="#00d7ff"/>
+    <text x="76" y="162" text-anchor="middle" fill="#12141c" font-size="18" font-weight="700">1</text>
+    <text x="160" y="162" text-anchor="middle" fill="#00d7ff" font-size="20" font-weight="700">Clone</text>
+    <text x="160" y="210" text-anchor="middle" fill="#f4f1e8" font-size="16">git clone</text>
+    <text x="160" y="236" text-anchor="middle" fill="#d7dbe7" font-size="15">the public repo</text>
+    <text x="160" y="280" text-anchor="middle" fill="#d7dbe7" font-size="15">then cd into it</text>
+
+    <rect x="300" y="116" width="240" height="250" rx="18" fill="#1d2230" stroke="#ffd700" stroke-width="2"/>
+    <circle cx="336" cy="156" r="18" fill="#ffd700"/>
+    <text x="336" y="162" text-anchor="middle" fill="#12141c" font-size="18" font-weight="700">2</text>
+    <text x="420" y="162" text-anchor="middle" fill="#ffd700" font-size="20" font-weight="700">Setup</text>
+    <text x="420" y="210" text-anchor="middle" fill="#f4f1e8" font-size="16">npm run setup</text>
+    <text x="420" y="246" text-anchor="middle" fill="#d7dbe7" font-size="15">copies .env.example</text>
+    <text x="420" y="270" text-anchor="middle" fill="#d7dbe7" font-size="15">config + inbox templates</text>
+    <text x="420" y="304" text-anchor="middle" fill="#d7dbe7" font-size="15">downloads Whisper</text>
+
+    <rect x="560" y="116" width="240" height="250" rx="18" fill="#1d2230" stroke="#00d7ff" stroke-width="2"/>
+    <circle cx="596" cy="156" r="18" fill="#00d7ff"/>
+    <text x="596" y="162" text-anchor="middle" fill="#12141c" font-size="18" font-weight="700">3</text>
+    <text x="680" y="162" text-anchor="middle" fill="#00d7ff" font-size="20" font-weight="700">Keys</text>
+    <text x="680" y="210" text-anchor="middle" fill="#f4f1e8" font-size="16">fill .env</text>
+    <text x="680" y="246" text-anchor="middle" fill="#d7dbe7" font-size="15">ElevenLabs key</text>
+    <text x="680" y="270" text-anchor="middle" fill="#d7dbe7" font-size="15">and voice ID</text>
+    <text x="680" y="304" text-anchor="middle" fill="#d7dbe7" font-size="15">sign in to an AI CLI</text>
+
+    <rect x="820" y="116" width="240" height="250" rx="18" fill="#1d2230" stroke="#7CFFB2" stroke-width="2"/>
+    <circle cx="856" cy="156" r="18" fill="#7CFFB2"/>
+    <text x="856" y="162" text-anchor="middle" fill="#12141c" font-size="18" font-weight="700">4</text>
+    <text x="940" y="162" text-anchor="middle" fill="#7CFFB2" font-size="20" font-weight="700">Doctor</text>
+    <text x="940" y="210" text-anchor="middle" fill="#f4f1e8" font-size="16">npm run doctor</text>
+    <text x="940" y="246" text-anchor="middle" fill="#d7dbe7" font-size="15">prints OK or MISS</text>
+    <text x="940" y="270" text-anchor="middle" fill="#d7dbe7" font-size="15">never prints secrets</text>
+    <text x="940" y="304" text-anchor="middle" fill="#d7dbe7" font-size="15">MISS on keys is normal</text>
+  </g>
+</svg>

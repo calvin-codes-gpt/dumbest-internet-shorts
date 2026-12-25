@@ -1,17 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" role="img" aria-labelledby="title desc">
-  <title id="title">Vertical Short layout</title>
-  <desc id="desc">1080 by 1920 layout with hook, media, captions, credit, and optional facecam.</desc>
-  <rect width="420" height="760" rx="28" fill="#0d0f16"/>
-  <rect x="70" y="30" width="280" height="700" rx="28" fill="#171b27" stroke="#2b3348" stroke-width="4"/>
-  <rect x="78" y="42" width="264" height="8" rx="4" fill="#2a3144"/>
-  <rect x="78" y="42" width="150" height="8" rx="4" fill="#ffd700"/>
-  <rect x="98" y="70" width="224" height="44" rx="10" fill="#22283a"/>
-  <text x="210" y="98" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="14">HOOK TEXT</text>
-  <rect x="98" y="140" width="224" height="280" rx="12" fill="#243049"/>
-  <text x="210" y="285" text-anchor="middle" fill="#9eb0d0" font-family="Segoe UI, Arial, sans-serif" font-size="16">clip / framed card</text>
-  <text x="210" y="470" text-anchor="middle" fill="#ffd700" font-family="Arial Black, Arial, sans-serif" font-size="20">KARAOKE</text>
-  <text x="210" y="498" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="20">CAPTIONS</text>
-  <circle cx="130" cy="620" r="42" fill="#2d364c" stroke="#00d7ff" stroke-width="4"/>
-  <text x="130" y="626" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="12">face</text>
-  <text x="250" y="680" text-anchor="middle" fill="#c9d0e0" font-family="Segoe UI, Arial, sans-serif" font-size="12">source credit</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 980" role="img" aria-labelledby="title desc">
+  <title id="title">Rendered Short layout</title>
+  <desc id="desc">True 9:16 layout: top progress bar, top-centre credit, hook for about 2 seconds, framed or full-bleed clip, gold karaoke captions, optional facecam off by default.</desc>
+  <rect width="720" height="980" rx="28" fill="#0d0f16"/>
+  <text x="360" y="46" text-anchor="middle" fill="#f4f1e8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">What the renderer burns in</text>
+  <text x="360" y="74" text-anchor="middle" fill="#b7c0d4" font-family="Segoe UI, Arial, sans-serif" font-size="16">1080 x 1920 canvas. You do not place these by hand.</text>
+
+  <rect x="180" y="96" width="360" height="640" rx="26" fill="#171b27" stroke="#2b3348" stroke-width="4"/>
+
+  <rect x="186" y="102" width="348" height="4" fill="#2a3144"/>
+  <rect x="186" y="102" width="196" height="4" fill="#ffd700"/>
+
+  <rect x="222" y="118" width="276" height="22" rx="8" fill="#22283a"/>
+  <text x="360" y="134" text-anchor="middle" fill="#d7dbe7" font-family="Segoe UI, Arial, sans-serif" font-size="12">uploader  ·  platform</text>
+
+  <rect x="214" y="150" width="292" height="32" rx="8" fill="#2a2414"/>
+  <text x="360" y="171" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="13">HOOK TEXT  ~2.3s</text>
+
+  <rect x="198" y="196" width="324" height="300" rx="10" fill="#243049"/>
+  <text x="360" y="340" text-anchor="middle" fill="#c5d4ee" font-family="Segoe UI, Arial, sans-serif" font-size="16">clip area</text>
+  <text x="360" y="364" text-anchor="middle" fill="#9eb0d0" font-family="Segoe UI, Arial, sans-serif" font-size="13">full-bleed or framed card</text>
+
+  <text x="390" y="560" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="22">HOST <tspan fill="#ffd700">VOICE</tspan></text>
+  <text x="390" y="584" text-anchor="middle" fill="#9aa6bd" font-family="Segoe UI, Arial, sans-serif" font-size="12">karaoke captions</text>
+
+  <circle cx="248" cy="640" r="46" fill="#12141c" stroke="#00d7ff" stroke-width="3" stroke-dasharray="7 6"/>
+  <text x="248" y="636" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">optional</text>
+  <text x="248" y="650" text-anchor="middle" fill="#00d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">facecam</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#d7dbe7" font-size="16">
+    <text x="48" y="780">1. Progress bar sits on the top edge.</text>
+    <text x="48" y="812">2. Credit pill is top centre, and it stays on.</text>
+    <text x="48" y="844">3. Hook text lasts about 2.3 seconds.</text>
+    <text x="48" y="876">4. Vertical clips fill the frame. Landscape clips use a framed card.</text>
+    <text x="48" y="908">5. Captions are the host voiceover, not song lyrics. Active word is gold.</text>
+    <text x="48" y="940">6. Facecam is optional and off by default.</text>
+  </g>
 </svg>
