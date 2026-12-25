@@ -73,7 +73,7 @@ Facecam clips go in `assets/reactions/` (see that folder's README). Custom sound
 
 ![Rendered Short layout: top progress bar, top-centre credit, short-lived hook, clip area, gold karaoke captions, optional facecam, like/subscribe pop-ups](docs/layout.svg)
 
-The renderer burns this in. Vertical clips fill 9:16. Landscape clips sit in a framed card. Karaoke captions show the host voiceover, with the active word in gold. The source credit stays on. Facecam is optional and off by default. Two like/subscribe pop-ups come from `render.defaultSubscribeTexts`. Clip-speech subtitles and freeze-frame callouts appear only when the edit plan asks for them.
+The renderer burns this in. Vertical clips fill 9:16. Landscape clips sit in a framed card. Karaoke captions show the host voiceover, with the active word in gold. The source credit stays on. Facecam is optional and off by default. The AI writes two like/subscribe pop-ups; `render.defaultSubscribeTexts` is the fallback. Clip-speech subtitles and freeze-frame callouts appear only when the edit plan asks for them.
 
 ## Review
 

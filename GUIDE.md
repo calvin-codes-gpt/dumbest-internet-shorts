@@ -112,7 +112,7 @@ Run `npm run review` and open the folder it lists. You should see:
 
 ![Rendered Short layout: top progress bar, top-centre credit, short-lived hook, clip area, gold karaoke captions, optional facecam, like/subscribe pop-ups](docs/layout.svg)
 
-The renderer burns in the progress bar, credit, hook, captions, and two like/subscribe pop-ups from `render.defaultSubscribeTexts`. Facecam stays off unless you enable it.
+The renderer burns in the progress bar, credit, hook, and captions. The AI writes two like/subscribe pop-ups; `render.defaultSubscribeTexts` is the fallback. Facecam stays off unless you enable it.
 
 Want another pass without paying for voice again?
 
